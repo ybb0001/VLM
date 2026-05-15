@@ -1,0 +1,28 @@
+﻿生成启动时间为 2026/5/15 14:56:04。
+     1>项目“D:\Project\VLM\VLM\VLM.vcxproj”在节点 2 上(Rebuild 个目标)。
+     1>CustomBuild:
+         Moc'ing VLM.h...
+         Uic'ing VLM.ui...
+         Rcc'ing VLM.qrc...
+     1>RCC : warning : No resources in 'D:\Project\VLM\VLM\VLM.qrc'.
+         
+       ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\bin\CL.exe /c /I.\GeneratedFiles /I. /ID:\Qt\Qt5.8.0\5.8\msvc2015\include /I.\GeneratedFiles\Release /ID:\Qt\Qt5.8.0\5.8\msvc2015\include\QtCore /ID:\Qt\Qt5.8.0\5.8\msvc2015\include\QtGui /ID:\Qt\Qt5.8.0\5.8\msvc2015\include\QtWidgets /nologo /W1 /WX- /O2 /Oy- /D UNICODE /D WIN32 /D WIN64 /D QT_DLL /D QT_NO_DEBUG /D NDEBUG /D QT_CORE_LIB /D QT_GUI_LIB /D QT_WIDGETS_LIB /D _AFXDLL /Gm- /EHsc /MD /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Release\\" /Fd"Release\vc140.pdb" /Gd /TP /analyze- /errorReport:prompt GeneratedFiles\qrc_VLM.cpp
+         qrc_VLM.cpp
+         C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\bin\CL.exe /c /I.\GeneratedFiles /I. /ID:\Qt\Qt5.8.0\5.8\msvc2015\include /I.\GeneratedFiles\Release /ID:\Qt\Qt5.8.0\5.8\msvc2015\include\QtCore /ID:\Qt\Qt5.8.0\5.8\msvc2015\include\QtGui /ID:\Qt\Qt5.8.0\5.8\msvc2015\include\QtWidgets /nologo /W1 /WX- /O2 /Oy- /D UNICODE /D WIN32 /D WIN64 /D QT_DLL /D QT_NO_DEBUG /D NDEBUG /D QT_CORE_LIB /D QT_GUI_LIB /D QT_WIDGETS_LIB /D _AFXDLL /Gm- /EHsc /MD /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Release\\" /Fd"Release\vc140.pdb" /Gd /TP /analyze- /errorReport:prompt GeneratedFiles\Release\moc_VLM.cpp main.cpp VLM.cpp
+         moc_VLM.cpp
+         main.cpp
+         VLM.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+         正在生成代码...
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Project\VLM\Win32\Release\\VLM.exe" /NOLOGO /LIBPATH:D:\Qt\Qt5.8.0\5.8\msvc2015\lib qtmain.lib Qt5Core.lib Qt5Gui.lib Qt5Widgets.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /manifestinput:"C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\Include\Manifest\dpiaware.manifest" /PDB:"D:\Project\VLM\Win32\Release\VLM.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Project\VLM\Win32\Release\VLM.lib" /MACHINE:X86 /SAFESEH Release\qrc_VLM.obj
+         Release\moc_VLM.obj
+         Release\main.obj
+         Release\VLM.obj
+         VLM.vcxproj -> D:\Project\VLM\Win32\Release\VLM.exe
+     1>已完成生成项目“D:\Project\VLM\VLM\VLM.vcxproj”(Rebuild 个目标)的操作。
+
+已成功生成。
+
+已用时间 00:00:02.20
